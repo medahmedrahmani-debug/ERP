@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "defaultMode": "plan",
+    "allow": [
+      "Read(src/**)",
+      "Read(docs/**)",
+      "Read(supabase/**)",
+      "Bash(npm run:*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(grep:*)"
+    ],
+    "ask": [
+      "Bash(npm install:*)",
+      "Bash(npx:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Write(supabase/migrations/**)",
+      "Edit(supabase/migrations/**)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(**/.env*)",
+      "Read(**/*.pem)",
+      "Write(docs/**)",
+      "Edit(docs/**)",
+      "Bash(rm:*)",
+      "Bash(git push --force:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(supabase db reset:*)"
+    ]
+  }
+}
